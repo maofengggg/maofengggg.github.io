@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maofeng Tang</title>
+<meta name="description" content="Maofeng Tang — postdoctoral researcher at the University of Tennessee, Knoxville, working on generative models, self-supervised representation learning, person re-identification and remote sensing.">
+<link rel="icon" href="assets/avatar.png">
+<style>
+  :root { --text:#1f2328; --muted:#59636e; --accent:#7a2e8e; --line:#e5e7eb; --bg:#ffffff; --chip:#f4eef6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text:#e6edf3; --muted:#9198a1; --accent:#d59be6; --line:#30363d; --bg:#0d1117; --chip:#2a1f30; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:48px 24px 64px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  header { display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  header img { width:160px; height:160px; border-radius:50%; flex:none; }
+  header .who { flex:1; min-width:260px; }
+  h1 { margin:0 0 4px; font-size:2rem; }
+  .role { color:var(--muted); margin:0 0 12px; }
+  .links a { margin-right:14px; font-weight:500; }
+  h2 { font-size:1.25rem; margin:44px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  p { margin:0 0 12px; }
+  ul.news { list-style:none; padding:0; margin:0; }
+  ul.news li { display:flex; gap:16px; padding:4px 0; }
+  ul.news .date { color:var(--muted); flex:none; width:72px; font-variant-numeric:tabular-nums; }
+  .pub { padding:12px 0; border-bottom:1px solid var(--line); }
+  .pub:last-child { border-bottom:none; }
+  .pub .title { font-weight:600; }
+  .pub .authors, .pub .venue { color:var(--muted); font-size:.95rem; }
+  .pub .venue b { color:var(--text); }
+  .pub .tldr { font-size:.95rem; margin-top:4px; }
+  .pub .plinks a { font-size:.9rem; margin-right:10px; }
+  .me { font-weight:600; color:var(--text); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; }
+  .chips li { background:var(--chip); padding:2px 10px; border-radius:999px; font-size:.9rem; }
+  details summary { cursor:pointer; color:var(--accent); margin:12px 0 4px; }
+  ul.plain { padding-left:20px; margin:0; }
+  ul.plain li { margin:4px 0; }
+  .item { display:flex; gap:16px; padding:6px 0; }
+  .item .when { color:var(--muted); flex:none; width:110px; font-variant-numeric:tabular-nums; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:56px; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="assets/avatar.png" alt="Avatar: a grid of images denoising from noise into the letters MT">
+  <div class="who">
+    <h1>Maofeng Tang</h1>
+    <p class="role">Postdoctoral Researcher · University of Tennessee, Knoxville</p>
+    <p class="links">
+      <a href="mailto:mtang4@vols.utk.edu">Email</a>
+      <a href="https://github.com/maofengggg">GitHub</a>
+      <a href="https://www.linkedin.com/in/maofeng-tang-40a5ab276/">LinkedIn</a>
+    </p>
+  </div>
+</header>
+
+<h2>About</h2>
+<p>I am a postdoctoral researcher at the University of Tennessee, Knoxville, working with Prof. Hairong Qi. My research is in computer vision and generative modeling: latent diffusion, self-supervised representation learning, person re-identification, and remote sensing.</p>
+<p>I received my Ph.D. in Computer Engineering from UTK in 2026, after an M.S. in Remote Sensing at the University of Chinese Academy of Sciences and a B.S. in Geodesy and Geomatics at Wuhan University. My path runs from hyperspectral unmixing, through self-supervised learning for remote sensing, to representation learning and generative models for general vision. One thread runs through all of it: pulling apart the factors mixed inside a signal or a representation, and understanding the training dynamics that shape it.</p>
+<ul class="chips">
+  <li>Latent diffusion</li><li>Self-supervised learning</li><li>Disentangled representations</li>
+  <li>Training dynamics</li><li>Person re-identification</li><li>Remote sensing</li>
+</ul>
+
+<h2>News</h2>
+<ul class="news">
+  <li><span class="date">2026-12</span><span><i>Two Momenta</i> accepted at <b>ICLR 2027</b>.</span></li>
+  <li><span class="date">2026-09</span><span><i>ExPLoRe</i> presented at <b>ECCV 2026</b>.</span></li>
+  <li><span class="date">2026-07</span><span><i>XTRA</i> presented at <b>ICML 2026</b> in Seoul.</span></li>
+  <li><span class="date">2026</span><span>Started as a postdoctoral researcher at UTK; Adobe Research gift funding renewed.</span></li>
+</ul>
+
+<h2>Selected Publications</h2>
+
+<div class="pub">
+  <div class="title">Two Momenta: A Training-Dynamics View of the EMA Teacher</div>
+  <div class="authors"><span class="me">Maofeng Tang</span>, Hairong Qi</div>
+  <div class="venue"><b>ICLR 2027</b></div>
+  <div class="tldr">Uses Koopman operator theory to analyze the training dynamics of EMA teachers in self-distillation.</div>
+  <div class="plinks"><a href="https://openreview.net/forum?id=2obd58gdsy">OpenReview</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">The Extra Tokens Matter: Disentangled Representation Learning with Vision Transformers</div>
+  <div class="authors"><span class="me">Maofeng Tang</span>, Hairong Qi</div>
+  <div class="venue"><b>ICML 2026</b></div>
+  <div class="tldr">Adds dedicated factor tokens to a Vision Transformer and a Minimum Volume Constraint that keeps the factors apart, giving disentangled, interpretable representations.</div>
+  <div class="plinks"><a href="https://proceedings.mlr.press/v306/tang26s.html">Paper</a><a href="https://github.com/maofengggg/XTRA">Code</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">ExPLoRe: Expert Patch-Level Loss Routing for Multi-objective Masked Image Modeling</div>
+  <div class="authors">Konstantinos Georgiou, <span class="me">Maofeng Tang</span>, Hairong Qi</div>
+  <div class="venue"><b>ECCV 2026</b></div>
+  <div class="tldr">Reuses Soft Mixture-of-Experts dispatch weights as per-patch loss coefficients, so each patch weighs the training objectives by its own content.</div>
+  <div class="plinks"><a href="https://doi.org/10.1007/978-3-032-37314-4_16">Paper</a><a href="https://github.com/aicip/ExPLoRe">Code</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">Cross-Scale MAE: A Tale of Multiscale Exploitation in Remote Sensing</div>
+  <div class="authors"><span class="me">Maofeng Tang</span>, Andrei Cozma, Konstantinos Georgiou, Hairong Qi</div>
+  <div class="venue"><b>NeurIPS 2023</b></div>
+  <div class="tldr">A masked autoencoder that learns consistent representations across image scales for remote sensing imagery.</div>
+  <div class="plinks"><a href="https://papers.nips.cc/paper_files/paper/2023/hash/3fadcbd0437f4717723ff3f6f7216800-Abstract-Conference.html">Paper</a><a href="https://arxiv.org/abs/2401.15855">arXiv</a><a href="https://github.com/aicip/Cross-Scale-MAE">Code</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">Semantic Segmentation in Aerial Imagery Using Multi-Level Contrastive Learning with Local Consistency</div>
+  <div class="authors"><span class="me">Maofeng Tang</span>, Konstantinos Georgiou, Hairong Qi, et al.</div>
+  <div class="venue"><b>WACV 2023</b></div>
+  <div class="plinks"><a href="https://openaccess.thecvf.com/content/WACV2023/html/Tang_Semantic_Segmentation_in_Aerial_Imagery_Using_Multi-Level_Contrastive_Learning_With_WACV_2023_paper.html">Paper</a></div>
+</div>
+
+<details>
+  <summary>Earlier work: hyperspectral unmixing and remote sensing</summary>
+  <ul class="plain">
+    <li><i>Looking into a Pixel by Nonlinear Unmixing — A Generative Approach.</i> <span class="me">M. Tang</span>, H. Qi. arXiv 2026. <a href="https://arxiv.org/abs/2604.01141">arXiv</a></li>
+    <li><i>Koopman-Based Transition Detection in Satellite Imagery.</i> F. Wang, W. Tang, <span class="me">M. Tang</span>, et al. IGARSS 2024.</li>
+    <li><i>Advancing Multi-Scale Remote Sensing Analysis Through Self-Supervised Learning Fine-Tuning Strategies.</i> K. Georgiou, <span class="me">M. Tang</span>, et al. IGARSS 2024.</li>
+    <li><i>Kudzu Invasion and Its Influential Factors in the Southeastern United States.</i> M. Shen, <span class="me">M. Tang</span>, et al. JAG 2024.</li>
+    <li><i>Hyperspectral Nonlinear Unmixing via Generative Adversarial Network.</i> <span class="me">M. Tang</span>, Y. Qu, H. Qi. IGARSS 2020.</li>
+    <li><i>Integrating Spatial Information in the Normalized P-Linear Algorithm for Nonlinear Hyperspectral Unmixing.</i> <span class="me">M. Tang</span>, et al. IEEE JSTARS 2018.</li>
+    <li><i>Multiharmonic Postnonlinear Mixing Model for Hyperspectral Nonlinear Unmixing.</i> <span class="me">M. Tang</span>, et al. IEEE GRSL 2018.</li>
+    <li><i>Nonlinear Hyperspectral Unmixing Based on Normalized P-Linear Algorithm.</i> <span class="me">M. Tang</span>, et al. IGARSS 2017.</li>
+  </ul>
+</details>
+
+<h2>Research Projects</h2>
+<div class="item"><span class="when">2025 – now</span><span><b>Adobe Research gift funding</b> — joint tokenizer–diffusion training and how generative models should be evaluated.</span></div>
+<div class="item"><span class="when">2026 – now</span><span><b>IARPA VLINCS</b> — end-to-end person re-identification from raw video: detection, tracking, and matching across days, scenes, and cameras.</span></div>
+<div class="item"><span class="when">2021 – 2024</span><span><b>IARPA SMART</b> — automated broad-area search over time-series satellite imagery.</span></div>
+<div class="item"><span class="when">2018 – 2020</span><span><b>IARPA CORE3D</b> — large-scale 3D environment modeling.</span></div>
+
+<h2>Education</h2>
+<div class="item"><span class="when">2018 – 2026</span><span><b>Ph.D., Computer Engineering</b>, University of Tennessee, Knoxville</span></div>
+<div class="item"><span class="when">2015 – 2018</span><span><b>M.S., Remote Sensing</b>, University of Chinese Academy of Sciences</span></div>
+<div class="item"><span class="when">2011 – 2015</span><span><b>B.S., Geodesy and Geomatics</b>, Wuhan University</span></div>
+
+<h2>Honors</h2>
+<div class="item"><span class="when">2025</span><span>Adobe Research University Gift Program</span></div>
+<div class="item"><span class="when">2022, 2023</span><span>Tennessee Fellowship for Graduate Excellence, University of Tennessee, Knoxville</span></div>
+
+<footer>Last updated December 2026</footer>
+</main>
+</body>
+</html>
